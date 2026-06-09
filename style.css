@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  /* Latar belakang transisi warna pastel cerah melankolis */
+  background: linear-gradient(135deg, #fff0f5 0%, #e6e6fa 100%);
+  color: #5d5179;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   KUSTOMISASI HALAMAN LOGIN (index.html)
+   ========================================== */
+.login_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  padding: 20px;
+}
+
+.login_form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 35px 20px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border: 2px solid #ffb6c1;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(255, 182, 193, 0.4);
+  gap: 15px;
+}
+
+.login_container h2 {
+  color: #ff6b8b;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  max-width: 300px;
+  height: 45px;
+  border: 2px solid #ffe4e1;
+  border-radius: 15px;
+  padding-left: 15px;
+  font-size: 14px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border: 2px solid #ff6b8b;
+  box-shadow: 0 0 10px rgba(255, 107, 139, 0.2);
+}
+
+button[type="submit"] {
+  width: 100%;
+  max-width: 300px;
+  height: 45px;
+  background: linear-gradient(135deg, #ff6b8b 0%, #ff87a0 100%);
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 107, 139, 0.3);
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #ff87a0 0%, #ff6b8b 100%);
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+.login_description {
+  font-size: 14px;
+  color: #a195b9;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.login_description strong {
+  color: #ff6b8b;
+}
+
+/* ==========================================
+   KUSTOMISASI HALAMAN ULAR TAHUN (birthday.html)
+   ========================================== */
+.song {
+  visibility: hidden;
+}
+
+.container {
+  height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  visibility: hidden;
+  width: 100vw;
+}
+
+.container > div {
+  left: 0;
+  right: 0;
+  top: 18vh;
+  position: absolute;
+}
+
+.one { font-size: 4rem; color: #ff6b8b; font-weight: 600; text-shadow: 2px 2px #ffb6c1; }
+.two { font-size: 1.3rem; font-weight: 300; color: #776895; }
+.three { font-size: 3.5rem; font-weight: 600; color: #ff9f43; }
+
+.four .text-box {
+  background: #ffffff;
+  border: 3px solid #ffb6c1;
+  border-radius: 25px;
+  margin: 0 auto;
+  padding: 25px;
+  position: relative;
+  width: 90%;
+  max-width: 550px;
+  box-shadow: 0 10px 20px rgba(255, 182, 193, 0.3);
+}
+
+.text-box p { margin: 0; text-align: center; line-height: 1.6; font-size: 1.1rem; }
+.text-box span { visibility: hidden; }
+
+.text-box .fake-btn {
+  background: linear-gradient(135deg, #ff6b8b 0%, #ff87a0 100%);
+  border-radius: 50px;
+  bottom: -25px;
+  right: 50%;
+  transform: translateX(50%);
+  position: absolute;
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(255, 107, 139, 0.4);
+}
+
+.five p { font-size: 2.2rem; position: absolute; left: 0; right: 0; font-weight: 400; }
+.idea-3 strong { background-color: #ffb6c1; color: #fff; border-radius: 10px; display: inline-block; padding: 5px 12px; }
+.five .idea-5 { font-size: 4.5rem; color: #ff4757; }
+.idea-5 span, .idea-6 span, .wish-hbd span { display: inline-block; }
+.idea-6 span { font-size: 12rem; font-weight: bold; color: #ff6b8b; }
+
+/* Kustomisasi Wadah Foto Bertumpuk */
+.six { position: relative; top: 5vh; z-index: 1; }
+.photo-gallery { position: relative; width: 280px; height: 280px; margin: 0 auto 20px auto; }
+
+.six .profile-picture {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.8s ease-in-out;
+  cursor: pointer;
+}
+
+/* Transisi Foto Aktif */
+.six .profile-picture.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ATURAN LAPTOP KAMU: Tetap Menggunakan Aturan yang Sudah Pas */
+.six .hat {
+  position: absolute;
+  left: 50%;
+  top: -120px; 
+  transform: translateX(-50%) rotate(0deg);
+  width: 90px;
+  z-index: 10;
+}
+
+.wish-hbd { font-size: 3rem; margin: 10px 0; color: #ff6b8b; text-transform: uppercase; font-weight: 600; }
+.wish h5 { font-size: 1.3rem; font-weight: 300; color: #6c5ce7; line-height: 1.6; }
+
+/* Pengaturan Balon Besar di Laptop/PC */
+.ballons img { 
+  display: inline-block; 
+  position: absolute; 
+  width: 500px; 
+  max-width: 45vw;
+}
+.ballons img:nth-child(even) { left: -20%; }
+.ballons img:nth-child(odd) { right: -20%; }
+.ballons img:nth-child(3n + 0) { left: 25%; }
+
+.eight { height: 100vh; position: fixed; top: 0; width: 100vw; }
+.eight svg { left: 0; position: absolute; top: 0; visibility: hidden; width: 20px; z-index: -1; }
+.eight svg:nth-child(1) { fill: #ff6b8b; left: 10vw; top: 15vh; }
+.eight svg:nth-child(2) { fill: #fffa65; left: 40vw; top: 25vh; }
+.eight svg:nth-child(3) { fill: #1dd1a1; left: 25vw; top: 35vh; }
+.eight svg:nth-child(4) { fill: #1e90ff; left: 65vw; top: 50vh; }
+.eight svg:nth-child(5) { fill: #ffa502; left: 80vw; top: 30vh; }
+
+.nine p { font-size: 1.8rem; font-weight: 300; }
+#replay { color: #ff6b8b; font-weight: bold; text-decoration: underline; cursor: pointer; display: inline-block; margin-top: 15px; }
+.last-smile { font-size: 3rem; margin-top: 20px; }
+
+/* FITUR LUCU: Efek Foto Profil berputar 360 derajat saat diklik */
+.six .profile-picture:active {
+  transform: scale(0.9) rotate(360deg) !important;
+  transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+/* ==========================================
+   PENGATURAN RESPONSIF KHUSUS LAYAR HP 
+   ========================================== */
+@media screen and (max-width: 600px) {
+  .one { font-size: 2.5rem; }
+  .three { font-size: 2.2rem; }
+  .five .idea-5 { font-size: 2.8rem; }
+  .idea-6 span { font-size: 7rem; }
+  .photo-gallery { width: 220px; height: 220px; }
+  .wish-hbd { font-size: 2rem; }
+  .wish h5 { font-size: 1rem; }
+  .nine p { font-size: 1.2rem; }
+
+  /* KHUSUS HP: Topi otomatis menyesuaikan agar tidak melayang */
+  .six .hat {
+    position: absolute;
+    left: 50%;
+    top: -85px;       /* Diturunkan agar pas menempel di kepala saat di HP */
+    transform: translateX(-50%) rotate(0deg);
+    width: 70px;      /* Ukuran topi dikecilkan agar seimbang dengan foto HP */
+    z-index: 10;
+  }
+
+  /* Membuat balon mengecil secara proporsional saat dibuka di HP */
+  .ballons img { 
+    width: 180px; 
+    max-width: 100%;
+  }
+  .ballons img:nth-child(even) { left: -5%; }
+  .ballons img:nth-child(odd) { right: -5%; }
+  .ballons img:nth-child(3n + 0) { left: 15%; }
+}
